@@ -1,11 +1,44 @@
-# Hi, I'm Facundo
+Facundo Franco
 
-Founder of [ScoutHalo](https://scouthalo.com) — building AI-powered search for the physical world.
+Founder · AI Agent Operator · AI-Native Product Builder
 
-I build AI-native products, from search and discovery platforms to autonomous agent systems.
+I build AI-native products at the intersection of engineering, intelligence and business operations.
 
-**Currently focused on:** Building ScoutHalo, improving search relevance, and bringing the product to market.
+My background spans e-commerce operations, software engineering, AI systems and multi-agent orchestration.
 
-**Previously built:** Sella AI and Martel.
+Projects
 
-[Website](https://facundofranco.com) · [ScoutHalo](https://scouthalo.com)
+ScoutHalo
+
+AI-powered location intelligence platform combining real-world search, visual intelligence, geospatial systems and evidence-based recommendations.
+
+scouthalo.com
+
+Sella
+
+Conversational AI prototype exploring intelligent product recommendations and assisted commerce.
+
+sellahq.com
+
+Agent Operator
+
+An independent thesis on agent orchestration, systems thinking, verification and AI-native engineering, grounded in practical experience.
+
+The model is a commodity. The operator is not.
+
+agentoperator.io
+
+Engineering Focus
+
+* AI-native product development
+* Multi-agent orchestration
+* Search and retrieval systems
+* Geospatial and visual intelligence
+* System architecture and evaluation
+* Production reliability
+
+Connect
+
+* Personal Website
+* Engineering & Product
+* X
