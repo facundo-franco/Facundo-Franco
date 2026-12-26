@@ -22,13 +22,15 @@ Built around probabilistic forecasting, systematic hypothesis testing and predic
 
 [kyron.one](https://kyron.one)
 
-### Agent Operator
+Agent Operator
 
-An independent thesis on agent orchestration, systems thinking, verification and AI-native engineering, grounded in practical experience.
+An independent research and education initiative focused on agent orchestration, systems thinking, verification and AI-native engineering, grounded in practical experience.
 
-*The model is a commodity. The operator is not.*
+The discipline of building with AI.
 
-[agentoperator.io](https://agentoperator.io)
+Research · Methodology · Education
+
+agentoperator.io
 
 ### Sella
 
