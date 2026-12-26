@@ -30,7 +30,7 @@ The discipline of building with AI.
 
 Research · Methodology · Education
 
-agentoperator.io
+[agentoperator.io](https://agentoperator.io)
 
 ### Sella
 
