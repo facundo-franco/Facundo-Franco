@@ -22,7 +22,7 @@ Built around probabilistic forecasting, systematic hypothesis testing and predic
 
 [kyron.one](https://kyron.one)
 
-Agent Operator
+### Agent Operator
 
 An independent research and education initiative focused on agent orchestration, systems thinking, verification and AI-native engineering, grounded in practical experience.
 
