@@ -24,7 +24,7 @@ Built around probabilistic forecasting, systematic hypothesis testing and predic
 
 ### Agent Operator
 
-An independent research and education initiative focused on agent orchestration, systems thinking, verification and AI-native engineering, grounded in practical experience.
+The discipline of building with AI. Independent research and education on AI-native engineering, agent orchestration and human-agent collaboration.
 
 The discipline of building with AI.
 
